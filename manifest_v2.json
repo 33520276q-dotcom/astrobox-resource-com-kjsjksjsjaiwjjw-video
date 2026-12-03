@@ -27,13 +27,13 @@
       "icon": "globe"
     },
     {
-      "title": "下载安卓端同步器(官网)",
+      "title": "下载安卓端(官网)",
       "url": "https://cloudband.store/apps/wristvideo",
       "icon": "download"
     },
     {
-      "title": "下载安卓端同步器(网盘)",
-      "url": "https://pan.quark.cn/s/cd73f6133726",
+      "title": "蓝奏云网盘下载安卓端(提取码cm09)",
+      "url": "https://chessstudio.lanzoup.com/iLriZ4i98pdi?pwd=cm09",
       "icon": "download"
     }
   ],
@@ -253,6 +253,7 @@
       "version": "1.6.8",
       "strategy": "prompt",
       "reason": "此版本修复了图片和视频的重大错误,旧版本可能导致某些图片花屏或者视频无法播放,以及修复了一些其他bug,我们建议所有用户立即更新此版本"
-    }
+    },
+    "enableAstroBoxCreatorFeatures": true
   }
 }
