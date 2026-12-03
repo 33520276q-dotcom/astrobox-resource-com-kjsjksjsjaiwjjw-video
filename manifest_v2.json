@@ -253,7 +253,6 @@
       "version": "1.6.8",
       "strategy": "prompt",
       "reason": "此版本修复了图片和视频的重大错误,旧版本可能导致某些图片花屏或者视频无法播放,以及修复了一些其他bug,我们建议所有用户立即更新此版本"
-    },
-    "enableAstroBoxCreatorFeatures": true
+    }
   }
 }
