@@ -39,9 +39,9 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.6.7",
-      "file_name": "downloads/mi-album-watch-1.6.7.rpk",
-      "versionCode": 39,
+      "version": "1.6.8",
+      "file_name": "downloads/mi-album-watch-1.6.8.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -58,9 +58,9 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.6.7",
-      "file_name": "downloads/mi-album-watch-1.6.7.rpk",
-      "versionCode": 39,
+      "version": "1.6.8",
+      "file_name": "downloads/mi-album-watch-1.6.8.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -77,9 +77,9 @@
       ]
     },
     "xmrw6": {
-      "version": "1.6.7",
-      "file_name": "downloads/mi-album-watch-1.6.7.rpk",
-      "versionCode": 39,
+      "version": "1.6.8",
+      "file_name": "downloads/mi-album-watch-1.6.8.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -96,9 +96,9 @@
       ]
     },
     "xmb9p": {
-      "version": "1.6.7",
-      "file_name": "downloads/mi-album-watch-1.6.7.rpk",
-      "versionCode": 39,
+      "version": "1.6.8",
+      "file_name": "downloads/mi-album-watch-1.6.8.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -115,9 +115,9 @@
       ]
     },
     "xmb10p": {
-      "version": "1.6.7",
-      "file_name": "downloads/mi-album-watch-1.6.7.rpk",
-      "versionCode": 39,
+      "version": "1.6.8",
+      "file_name": "downloads/mi-album-watch-1.6.8.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -134,9 +134,9 @@
       ]
     },
     "xmws3": {
-      "version": "1.6.7",
-      "file_name": "downloads/mi-album-watch-1.6.7.rpk",
-      "versionCode": 39,
+      "version": "1.6.8",
+      "file_name": "downloads/mi-album-watch-1.6.8.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -153,9 +153,9 @@
       ]
     },
     "xmws441": {
-      "version": "1.6.7",
-      "file_name": "downloads/mi-album-watch-1.6.7.rpk",
-      "versionCode": 39,
+      "version": "1.6.8",
+      "file_name": "downloads/mi-album-watch-1.6.8.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -172,9 +172,9 @@
       ]
     },
     "xmws4xring": {
-      "version": "1.6.7",
-      "file_name": "downloads/mi-album-watch-1.6.7.rpk",
-      "versionCode": 39,
+      "version": "1.6.8",
+      "file_name": "downloads/mi-album-watch-1.6.8.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -191,9 +191,9 @@
       ]
     },
     "xmws4": {
-      "version": "1.6.7",
-      "file_name": "downloads/mi-album-watch-1.6.7.rpk",
-      "versionCode": 39,
+      "version": "1.6.8",
+      "file_name": "downloads/mi-album-watch-1.6.8.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -210,9 +210,9 @@
       ]
     },
     "xmws541": {
-      "version": "1.6.7",
-      "file_name": "downloads/mi-album-watch-1.6.7.rpk",
-      "versionCode": 39,
+      "version": "1.6.8",
+      "file_name": "downloads/mi-album-watch-1.6.8.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -229,9 +229,9 @@
       ]
     },
     "xmws5": {
-      "version": "1.6.7",
-      "file_name": "downloads/mi-album-watch-1.6.7.rpk",
-      "versionCode": 39,
+      "version": "1.6.8",
+      "file_name": "downloads/mi-album-watch-1.6.8.rpk",
+      "versionCode": 40,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -248,5 +248,11 @@
       ]
     }
   },
-  "ext": {}
+  "ext": {
+    "forceUpdate": {
+      "version": "1.6.8",
+      "strategy": "prompt",
+      "reason": "此版本修复了图片和视频的重大错误,旧版本可能导致某些图片花屏或者视频无法播放,以及修复了一些其他bug,我们建议所有用户立即更新此版本"
+    }
+  }
 }
