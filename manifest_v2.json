@@ -3,7 +3,7 @@
     "id": "com.kjsjksjsjaiwjjw.video",
     "restype": "quick_app",
     "name": "米环相册",
-    "description": "还在为手表不能放视频而烦恼吗？还在羡慕别人的安卓手表能看视频吗？你一定需要米环相册。即使在学校，你的米环/米表也能看视频。不仅能看图片，而且可以在手表上流畅播放视频，手表最高可以播放15帧的视频。点开还能放大图片。私密相册保护你的隐私。蓝牙一键传到手表。多设备兼容。售价仅需3.99元。暂不支持iOS设备\n反馈建议加QQ群:2167076197",
+    "description": "还在为手表不能放视频而烦恼吗？还在羡慕别人的安卓手表能看视频吗？你一定需要米环相册。即使在学校，你的米环/米表也能看视频。不仅能看图片，而且可以在手表上流畅播放视频，手表最高可以播放15帧的视频。点开还能放大图片。私密相册保护你的隐私。蓝牙一键传到手表。多设备兼容。售价仅需3.99元。iOS（苹果）用户无需担心，电脑端打开 AstroBox 在插件市场搜索“米环相册”即可轻松传图传视频。\n\n反馈建议加QQ群:2167076197",
     "preview": [
       "media/mi-album-cover_v7_1200x800 (1).webp",
       "media/redmi_watch-2026-11-07-21-19-58.png",
@@ -32,16 +32,16 @@
       "icon": "download"
     },
     {
-      "title": "蓝奏云网盘下载安卓端(提取码e0ig)",
-      "url": "https://chessstudio.lanzn.com/ih5F24jy71de?pwd=e0ig",
+      "title": "蓝奏云网盘下载安卓端(提取码670a)",
+      "url": "https://chessstudio.lanzn.com/ic2Bh4kihr7e?pwd=67a0",
       "icon": "download"
     }
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.8.3",
-      "file_name": "downloads/mi-album-watch-1.8.3.rpk",
-      "versionCode": 55,
+      "version": "1.8.4",
+      "file_name": "downloads/mi-album-watch-1.8.4.rpk",
+      "versionCode": 56,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -58,9 +58,9 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.8.3",
-      "file_name": "downloads/mi-album-watch-1.8.3.rpk",
-      "versionCode": 55,
+      "version": "1.8.4",
+      "file_name": "downloads/mi-album-watch-1.8.4.rpk",
+      "versionCode": 56,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -77,9 +77,9 @@
       ]
     },
     "xmrw6": {
-      "version": "1.8.3",
-      "file_name": "downloads/mi-album-watch-1.8.3.rpk",
-      "versionCode": 55,
+      "version": "1.8.4",
+      "file_name": "downloads/mi-album-watch-1.8.4.rpk",
+      "versionCode": 56,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -96,9 +96,9 @@
       ]
     },
     "xmb9p": {
-      "version": "1.8.3",
-      "file_name": "downloads/mi-album-watch-1.8.3.rpk",
-      "versionCode": 55,
+      "version": "1.8.4",
+      "file_name": "downloads/mi-album-watch-1.8.4.rpk",
+      "versionCode": 56,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -115,9 +115,9 @@
       ]
     },
     "xmb10p": {
-      "version": "1.8.3",
-      "file_name": "downloads/mi-album-watch-1.8.3.rpk",
-      "versionCode": 55,
+      "version": "1.8.4",
+      "file_name": "downloads/mi-album-watch-1.8.4.rpk",
+      "versionCode": 56,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -134,9 +134,9 @@
       ]
     },
     "xmws3": {
-      "version": "1.8.3",
-      "file_name": "downloads/mi-album-watch-1.8.3.rpk",
-      "versionCode": 55,
+      "version": "1.8.4",
+      "file_name": "downloads/mi-album-watch-1.8.4.rpk",
+      "versionCode": 56,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -153,9 +153,9 @@
       ]
     },
     "xmws441": {
-      "version": "1.8.3",
-      "file_name": "downloads/mi-album-watch-1.8.3.rpk",
-      "versionCode": 55,
+      "version": "1.8.4",
+      "file_name": "downloads/mi-album-watch-1.8.4.rpk",
+      "versionCode": 56,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -172,9 +172,9 @@
       ]
     },
     "xmws4xring": {
-      "version": "1.8.3",
-      "file_name": "downloads/mi-album-watch-1.8.3.rpk",
-      "versionCode": 55,
+      "version": "1.8.4",
+      "file_name": "downloads/mi-album-watch-1.8.4.rpk",
+      "versionCode": 56,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -191,9 +191,9 @@
       ]
     },
     "xmws4": {
-      "version": "1.8.3",
-      "file_name": "downloads/mi-album-watch-1.8.3.rpk",
-      "versionCode": 55,
+      "version": "1.8.4",
+      "file_name": "downloads/mi-album-watch-1.8.4.rpk",
+      "versionCode": 56,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -210,9 +210,9 @@
       ]
     },
     "xmws541": {
-      "version": "1.8.3",
-      "file_name": "downloads/mi-album-watch-1.8.3.rpk",
-      "versionCode": 55,
+      "version": "1.8.4",
+      "file_name": "downloads/mi-album-watch-1.8.4.rpk",
+      "versionCode": 56,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -229,9 +229,9 @@
       ]
     },
     "xmws5": {
-      "version": "1.8.3",
-      "file_name": "downloads/mi-album-watch-1.8.3.rpk",
-      "versionCode": 55,
+      "version": "1.8.4",
+      "file_name": "downloads/mi-album-watch-1.8.4.rpk",
+      "versionCode": 56,
       "updatelogs": [
         {
           "version": "1.6.6",
@@ -250,10 +250,18 @@
   },
   "ext": {
     "forceUpdate": {
-      "version": "1.8.3",
+      "version": "1.8.4",
       "strategy": "prompt",
-      "reason": "修复了之前版本返回键失效的问题"
+      "reason": "此版本修复严重问题，请所有用户立即更新。"
     },
-    "enableAstroBoxCreatorFeatures": true
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "米环相册"
+        }
+      ]
+    }
   }
 }
